@@ -17,7 +17,8 @@ Welcome to the cifojava2022-5 wiki!
 
 - To work from base-project
   - Axios
-  - SPA 
+  - SPA : **(Single-page application)**
+    - [Single-page application vs. multiple-page application](https://medium.com/@NeotericEU/single-page-application-vs-multiple-page-application-2591588efe58)
   
 ## New tools
 
