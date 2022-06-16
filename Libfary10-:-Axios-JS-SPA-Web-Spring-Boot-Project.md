@@ -37,7 +37,7 @@ Welcome to the cifojava2022-5 wiki!
 
 ## Versions
 
-- [version 1.0](https://github.com/AlbertProfe/cifojava2022-5/tree/5f9f34909c26c6b5c5b4866ee59c3a450a3d9895/library10) : very basic project from `library5` with axios.get
+- [version 1.0](https://github.com/AlbertProfe/cifojava2022-5/tree/5f9f34909c26c6b5c5b4866ee59c3a450a3d9895/library10) : very basic project from `library5` with `axios.get`, then **parse** them into `string` and send to HTML view
   - FETCH books to load TABLE: `axios.get`
 
         const fetchBooks = () => {
