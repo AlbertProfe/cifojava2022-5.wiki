@@ -51,7 +51,13 @@ Welcome to the cifojava2022-5 wiki!
 - [version 2.0](https://github.com/AlbertProfe/cifojava2022-5/tree/6e10e1ff62cba01670284181a891a37cb5e4c16b/library10) : evolving project with fetchBooksAndPrintTable (create Table at JS)
   - [Images create table from JS](https://drive.google.com/drive/folders/1fu5z_eaElGVX9vOalBkbjtyqmT0VPd3n?usp=sharing) 
 
-- [version 3.0](https://github.com/AlbertProfe/cifojava2022-5/tree/065cee5396019efcd40dc8cbc80755c4951087cb/library10) : volving project with axios.post and toggle show/hide FORM
+- [version 3.0](https://github.com/AlbertProfe/cifojava2022-5/tree/065cee5396019efcd40dc8cbc80755c4951087cb/library10) : evolving project with `axios.post` and toggle show/hide FORM
 
-   -  ![Axios.post](https://drive.google.com/uc?id=18BelVpuIq_hCFWNFH1C8S_UCmPNznDKp)
+   - The mechanics will be the follow;
+     - After loading books at table (`axios.get`), the **toggle button** will show the `create New Book form`.
+     - Fill in the form and then `submit` will call `axios.post`
+     - Previosuly to `axios.post`, `sendToController` js will create the JSON-object Book.
+     - After that (once the **back-end** saved the book at BD-H2) the table will be updated and the form hidden **without leave out the URL**.   
+
+      ![Axios.post](https://drive.google.com/uc?id=18BelVpuIq_hCFWNFH1C8S_UCmPNznDKp)
 
