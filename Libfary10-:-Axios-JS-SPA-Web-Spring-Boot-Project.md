@@ -16,7 +16,7 @@ Welcome to the cifojava2022-5 wiki!
   - @Test JUnit Jupiter 
 
 - To work from base-project
-  - Axios: CommonJS usage, to fetch `sync` data from **API REST endpoint**
+  - Axios: CommonJS usage, to fetch `sync` data from **API REST endpoint** in this exercise, but later on we will work on `async`
   - SPA : **Single-page application**, readings:
     - [What is a Single Page Application?](https://huspi.com/blog-open/definitive-guide-to-spa-why-do-we-need-single-page-applications/)  
     - [Single-page application vs. multiple-page application](https://medium.com/@NeotericEU/single-page-application-vs-multiple-page-application-2591588efe58)
