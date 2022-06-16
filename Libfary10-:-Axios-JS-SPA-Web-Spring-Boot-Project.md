@@ -37,7 +37,7 @@ Welcome to the cifojava2022-5 wiki!
 
 ## Versions
 
-- [version 1.0](https://github.com/AlbertProfe/cifojava2022-5/tree/5f9f34909c26c6b5c5b4866ee59c3a450a3d9895/library10) : basic project from `library5` with axios.get
+- [version 1.0](https://github.com/AlbertProfe/cifojava2022-5/tree/5f9f34909c26c6b5c5b4866ee59c3a450a3d9895/library10) : very basic project from `library5` with axios.get
   - FETCH books to load TABLE: `axios.get`
 
         const fetchBooks = () => {
@@ -51,7 +51,7 @@ Welcome to the cifojava2022-5 wiki!
             .catch(error => console.error(error));
          };
 
-- [version 2.0](https://github.com/AlbertProfe/cifojava2022-5/tree/6e10e1ff62cba01670284181a891a37cb5e4c16b/library10) : evolving project with fetchBooksAndPrintTable (create Table at JS)
+- [version 2.0](https://github.com/AlbertProfe/cifojava2022-5/tree/6e10e1ff62cba01670284181a891a37cb5e4c16b/library10) : evolving project with `fetchBooksAndPrintTable` (create Table at JS)
   - [Images create table from JS](https://drive.google.com/drive/folders/1fu5z_eaElGVX9vOalBkbjtyqmT0VPd3n?usp=sharing) 
 
 - [version 3.0](https://github.com/AlbertProfe/cifojava2022-5/tree/065cee5396019efcd40dc8cbc80755c4951087cb/library10) : evolving project with `axios.post` and toggle show/hide FORM
