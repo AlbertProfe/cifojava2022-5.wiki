@@ -35,6 +35,18 @@ Welcome to the cifojava2022-5 wiki!
 ## Versions
 
 - [version 1.0](https://github.com/AlbertProfe/cifojava2022-5/tree/5f9f34909c26c6b5c5b4866ee59c3a450a3d9895/library10) : basic project from `library5` with axios.get
+  - FETCH books to load TABLE: `axios.get`
+
+        const fetchBooks = () => {
+            axios.get('http://localhost:8080/api/getBooks')
+                .then(response => {
+                //const books = response;
+                 const books = response.data;
+                 console.log(`GET all books list`, books);
+                 bookListInner.innerHTML = JSON.stringify(books);
+             })
+            .catch(error => console.error(error));
+         };
 
 - [version 2.0](https://github.com/AlbertProfe/cifojava2022-5/tree/6e10e1ff62cba01670284181a891a37cb5e4c16b/library10) : evolving project with fetchBooksAndPrintTable (create Table at JS)
   - [Images create table from JS](https://drive.google.com/drive/folders/1fu5z_eaElGVX9vOalBkbjtyqmT0VPd3n?usp=sharing) 
