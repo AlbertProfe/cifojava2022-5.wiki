@@ -26,7 +26,9 @@ Welcome to the cifojava2022-5 wiki!
     - Dependencies:
       - Using jsDelivr CDN: `<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>`
       - Using unpkg CDN: `<script src="https://unpkg.com/axios/dist/axios.min.js"></script>`
-  - SPA : [An SPA ](https://developer.mozilla.org/en-US/docs/Glossary/SPA) **(Single-page application)** is a web app implementation **that loads only a single web document, and then updates the body content of that single document via JavaScript APIs** such as [XMLHttpRequest](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest) and [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) when different content is to be shown.
+  - SPA : We should diffrenciate **SPA** (single page application) from **Multi-Page Applications** (MPA). 
+    - [An SPA ](https://developer.mozilla.org/en-US/docs/Glossary/SPA) **(Single-page application)** is a web app implementation **that loads only a single web document, and then updates the body content of that single document via JavaScript APIs** such as [XMLHttpRequest](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest)
+    - and [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) when different content is to be shown.
 
    
 
