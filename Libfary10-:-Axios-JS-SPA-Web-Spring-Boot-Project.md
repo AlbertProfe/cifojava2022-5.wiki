@@ -69,4 +69,4 @@ Welcome to the cifojava2022-5 wiki!
      - JS axios done, it is need to do the HTML job and some little work in js 
    - and a better version for `table`
 
-     ![Axios.post](https://drive.google.com/uc?id=1D22Qve6cqHsFBxRlawwJ3typnWy_53GN)
+     ![Axios.post and better table](https://drive.google.com/uc?id=1D22Qve6cqHsFBxRlawwJ3typnWy_53GN)
