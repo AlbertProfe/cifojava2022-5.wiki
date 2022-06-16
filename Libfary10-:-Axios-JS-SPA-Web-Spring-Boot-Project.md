@@ -5,7 +5,7 @@ Welcome to the cifojava2022-5 wiki!
 ## Base project
 
 - Base project:
-  - @Entity `book`
+  - @Entity `book` from `Library5`
   - POM
   - ThymeLeaf dependency
   - Library5
