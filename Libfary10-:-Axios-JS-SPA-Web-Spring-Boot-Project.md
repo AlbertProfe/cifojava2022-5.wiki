@@ -9,7 +9,7 @@ Welcome to the cifojava2022-5 wiki!
   - POM
   - ThymeLeaf dependency
   - Library5
-  - DataBase H2: `Library2`
+  - DataBase H2: `Library10`
     -  [First-time CREATE DDL](https://drive.google.com/file/d/1G5kxJpUKaL1lHpwez_w8_nCIqF68WVLx/view) : First-time CREATE DDL option (after that `UPDATE`) in `application.properties`
   - Application.properties
   - @Service, @CrudRepository JPA 2.0, @Component
