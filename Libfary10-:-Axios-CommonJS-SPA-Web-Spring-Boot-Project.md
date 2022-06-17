@@ -1,6 +1,6 @@
 Welcome to the cifojava2022-5 wiki!
 
-# Axios JS SPA Web Spring Boot Project
+# Axios CommonJS SPA Web Spring Boot Project
 
 ## Base project
 
