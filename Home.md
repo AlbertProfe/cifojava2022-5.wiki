@@ -23,9 +23,10 @@ Welcome to the cifojava2022-5 wiki!
 <summary>Library6</summary>
 
 - Base project:
-  - Library3
+  - Library1 > Library6server
+  - library5 > library6server 
   - Templates html Thymeleaf
-  - @Controller instead of @RestController
+  - @Controller and @RestController
   - @Service: RestTemplate 
 </details>  
 
