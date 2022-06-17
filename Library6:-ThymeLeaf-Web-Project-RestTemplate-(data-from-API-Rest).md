@@ -33,8 +33,8 @@ Welcome to the cifojava2022-5 wiki!
 ## Versions
 
 
-- [version 1.0]() : very basic project Server
-- [version 1.0]() : very basic project Client
+- [version 1.0](https://github.com/AlbertProfe/cifojava2022-5/tree/main/library6client) : very basic project Server
+- [version 1.0](https://github.com/AlbertProfe/cifojava2022-5/tree/main/library6server) : very basic project Client
 
 
  
