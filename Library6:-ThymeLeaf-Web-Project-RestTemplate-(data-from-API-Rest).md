@@ -23,6 +23,7 @@ Welcome to the cifojava2022-5 wiki!
     - ReponseEntity,
     - HttpEntity  
     - and others. 
+  - [WebClient](Non-blocking, reactive client to perform HTTP requests, exposing a fluent, reactive API over underlying HTTP client libraries such as Reactor Netty.) to replace RestTemplate : https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/reactive/function/client/WebClient.html  
   
 ## New tools
 
