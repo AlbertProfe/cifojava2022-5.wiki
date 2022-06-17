@@ -17,7 +17,12 @@ Welcome to the cifojava2022-5 wiki!
 
 - To work from base-project
   - Architectrure **Server** (Spring Boot) ` <API REST>` **Client** (Spring Boot)  
-  - RestTemplate [class](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html) : Synchronous client to perform HTTP requests, exposing a simple, template method API over underlying HTTP client libraries such as the JDK HttpURLConnection, Apache HttpComponents, and others.
+  - RestTemplate [class](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html) :** Synchronous client to perform HTTP requests**, exposing a simple, template method API over underlying HTTP client libraries such as:
+    - the JDK HttpURLConnection,
+    - Apache HttpComponents,
+    - ReponseEntity,
+    - HttpEntity  
+    - and others. 
   
 ## New tools
 
