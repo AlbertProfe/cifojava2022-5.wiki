@@ -17,13 +17,13 @@ Welcome to the cifojava2022-5 wiki!
 
 - To work from base-project
   - Architectrure **Server** (Spring Boot) ` <API REST>` **Client** (Spring Boot)  
-  - RestTemplate [class](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html) : Synchronous client to perform HTTP requests, exposing a simple, template method API over underlying HTTP client libraries such as the JDK HttpURLConnection, Apache HttpComponents, and others.
+  - RestTemplate
   
 ## New tools
 
   - Architectrure : both Spring Boot projects, different ports: **8080/8086**
 
-    ![Spring Boot Server-Client](https://drive.google.com/uc?id=11kvQbdG6QGsDfFh0ORqPTq2-2yHvpbQNB)
+       ![Spring Boot Server-Client](https://drive.google.com/uc?id=11kvQbdG6QGsDfFh0ORqPTq2-2yHvpbQNB)
 
   - RestTemplate : We should diffrenciate **SPA** (single page application) from **Multi-Page Applications** (MPA). 
     
