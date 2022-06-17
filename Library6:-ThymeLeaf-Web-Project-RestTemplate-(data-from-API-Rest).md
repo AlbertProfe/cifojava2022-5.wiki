@@ -54,5 +54,5 @@ Welcome to the cifojava2022-5 wiki!
 - [version 1.0](https://github.com/AlbertProfe/cifojava2022-5/tree/main/library6client) : very basic project Server
 - [version 1.0](https://github.com/AlbertProfe/cifojava2022-5/tree/main/library6server) : very basic project Client
 
+- [version 1.1]( https://github.com/AlbertProfe/cifojava2022-5/tree/d2823a35093a968f09133549c4b040477576e547/library6client) : create and update at client
 
- 
