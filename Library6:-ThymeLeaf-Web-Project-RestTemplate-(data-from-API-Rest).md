@@ -23,7 +23,8 @@ Welcome to the cifojava2022-5 wiki!
 
   - Architectrure : both Spring Boot projects, different ports: **8080/8086**
 
-       ![Spring Boot Server-Client](https://drive.google.com/uc?id=11kvQbdG6QGsDfFh0ORqPTq2-2yHvpbQNB)
+
+       ![Spring Boot Server-Client](https://drive.google.com/uc?id=1kvQbdG6QGsDfFh0ORqPTq2-2yHvpbQNB)
 
   - RestTemplate : We should diffrenciate **SPA** (single page application) from **Multi-Page Applications** (MPA). 
     
