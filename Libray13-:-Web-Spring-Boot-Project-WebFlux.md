@@ -12,14 +12,15 @@ Welcome to the cifojava2022-5 wiki!
 
 - To work from base-project
   - Reactive Paradigm: 
-  - Spring Boot [Webflux](https://hantsy.github.io/spring-reactive-sample/) : 
-  - Spring Data [Mongo](https://hantsy.github.io/spring-reactive-sample/data/data-mongo.html): Spring Data Mongo provides reactive variants of `MongoTemplate` and `MongoRepository`, aka `ReactiveMongoTemplate` and `ReactiveMongoRepository` which have reactive capabilities.  
+  - Spring Boot [Webflux](https://hantsy.github.io/spring-reactive-sample/) : [article](https://reflectoring.io/getting-started-with-spring-webflux/) and [book](https://stratospheric.dev/)
+  - Spring Data [Mongo](https://hantsy.github.io/spring-reactive-sample/data/data-mongo.html): Spring Data Mongo provides reactive variants of `MongoTemplate` and `MongoRepository`, aka `ReactiveMongoTemplate` and `ReactiveMongoRepository` which have reactive capabilities. 
+  - Reactive [manifesto](https://www.reactivemanifesto.org/)  
   
 ## New tools
  - Reactive Paradigm: 
   - Spring Boot Webflux
 
-
+![Reactive programming](https://reflectoring.io/images/posts/spring-webflux/non-blocking_request_hu2c851098de0d54cad7e10a8d6c8b280f_85250_1049x0_resize_box_3.png)
 ## Versions
 
 - [version 1.0](https://github.com/AlbertProfe/cifojava2022-5/tree/0d96432932f120cb685915de1b9b63a8d316b724/library13) : very basic project `List` to send async objects to `TH:`
