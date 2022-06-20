@@ -7,13 +7,13 @@ Welcome to the cifojava2022-5 wiki!
 | ------------- | ------------- | ------------- | ------------- 
 |  Library6server  | Server-Rest |Spring Boot Data `API Rest H2` | [Done]() |
 |  Library6client  | Client-Web | ThymeLeaf Web Project `RestTemplate` (data from API Rest) | [Done]() |
-|  Library7  | Server-Rest | `MongoDB` Spring Boot Project with API Rest | [To-do]() |
+|  Library7  | Server-Rest | `MongoDB` Spring Boot Project with API Rest | [Doing]() |
 |  Library8  | Server-Web | `Websockets` Spring Boot Project with JS Web-Client | [To-do]() |
 |  Library9  | Server-GraphQL | `GraphQL` Spring Boot Project with PlayGround | [To-do]() |
 |  Library10  | Server-Web-Axios | `Axios` JS SPA Web Spring Boot Project | [Done](https://github.com/AlbertProfe/cifojava2022-5/tree/5f9f34909c26c6b5c5b4866ee59c3a450a3d9895/library10) |
 |  Library11  | Client-Web-React | Spring Boot Server API Rest <> `JS React Client` | [To-do]() |
 |  Library12  | Server-Web-Security | Web Spring Boot Project `Thyemleaf-Security` | [To-do]() |
-|  Library13  | Server-Web | Web Spring Boot Project `WebFlux` | [To-do]() |
+|  Library13  | Server-Web | Web Spring Boot Project `WebFlux` | [Doing]() |
 
 
 
