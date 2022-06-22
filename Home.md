@@ -73,16 +73,6 @@ Welcome to the cifojava2022-5 wiki!
   - SPA 
 </details>
 
- ## (11) Web Spring Boot Project `Thyemleaf-Security`
-<details>
-<summary>Library11</summary>
-
-- Base project:
-  - Library5
-  - Security
-
-</details>
-
 
 ***
 
@@ -118,3 +108,24 @@ Welcome to the cifojava2022-5 wiki!
 
 </details>
 
+***
+
+## (11) Web Spring Boot Project `Thyemleaf-Security`
+<details>
+<summary>Library11</summary>
+
+- Base project:
+  - Library5
+  - Security
+
+</details>
+
+## (15) WebFlux Project `Video Streaming`
+<details>
+<summary>Library15</summary>
+
+- Base project:
+  - Library5
+  - Video Streaming
+
+</details>
