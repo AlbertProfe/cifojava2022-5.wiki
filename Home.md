@@ -2,6 +2,7 @@ Welcome to the cifojava2022-5 wiki!
 
 
 # Spring Boot Projects
+### Communication and data-connection APIs projects
 
 | Name | Type | Description | Link |
 | ------------- | ------------- | ------------- | ------------- 
@@ -12,7 +13,7 @@ Welcome to the cifojava2022-5 wiki!
 |  Library10  | Server-Web-Axios | `Axios` JS SPA Web Spring Boot Project | [Done](https://github.com/AlbertProfe/cifojava2022-5/tree/5f9f34909c26c6b5c5b4866ee59c3a450a3d9895/library10) |
 |  Library11  | Server-Web-Security | Web Spring Boot Project `Thyemleaf-Security` | [To-do]() |
 
-
+### Cloud-database projects
 
 | Name | Type | Description | Link |
 | ------------- | ------------- | ------------- | ------------- 
@@ -33,16 +34,6 @@ Welcome to the cifojava2022-5 wiki!
   - @Controller and @RestController
   - @Service: RestTemplate 
 </details>  
-
-## (7) `MongoDB` Spring Boot Project with API Rest
-<details>
-<summary>Library7</summary>
-
-- Base project:
-  - Library3
-  - MongoCrud
-  - @RestController
-</details>
 
 ## (8) `Websockets` Spring Boot Project with JS Web-Client
 <details>
@@ -83,6 +74,21 @@ Welcome to the cifojava2022-5 wiki!
   - Security
 
 </details>
+
+
+***
+
+
+## (7) Spring Boot Project with API Rest `MongoDB` 
+<details>
+<summary>Library7</summary>
+
+- Base project:
+  - Library3
+  - MongoCrud
+  - @RestController
+</details>
+
 
 ## (12) Spring Boot Server `DynamoDB AWS`
 <details>
