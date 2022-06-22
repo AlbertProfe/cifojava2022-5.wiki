@@ -16,7 +16,7 @@ Welcome to the cifojava2022-5 wiki!
 
 | Name | Type | Description | Link |
 | ------------- | ------------- | ------------- | ------------- 
-|  Library7  | Server-Rest | `MongoDB` Spring Boot Project with API Rest | [Doing]() |
+|  Library7  | Server-Rest | Web Spring Boot Project with `MongoDB`  | [Doing]() |
 |  Library12  | Server-Web | Web Spring Boot Projec with `DynamodDB AWS` | [To-do]() |
 |  Library13  | Server-Web | Web Spring Boot Project `WebFlux` | [Doing]() |
 |  Library14  | Server-Web | Web Spring Boot Project `WebFlux` with `Local-Reactive-MongoDB` | [Doing]() |
