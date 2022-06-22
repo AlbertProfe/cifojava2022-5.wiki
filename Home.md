@@ -20,7 +20,7 @@ Welcome to the cifojava2022-5 wiki!
 
 
   
-## (6) ThymeLeaf Web Project `RestTemplate` (data from API Rest)
+## (6S-6C) ThymeLeaf Web Project `RestTemplate` (data from API Rest)
 <details>
 <summary>Library6</summary>
 
@@ -92,9 +92,9 @@ Welcome to the cifojava2022-5 wiki!
 
 </details>
 
- ## (13) Web Spring Boot Project `WebFlux`
+ ## (13-14) Web Spring Boot Project `WebFlux`
 <details>
-<summary>Library13</summary>
+<summary>Library13-14</summary>
 
 - Base project:
   - Library5
