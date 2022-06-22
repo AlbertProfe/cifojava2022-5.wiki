@@ -30,6 +30,8 @@ Welcome to the cifojava2022-5 wiki!
 |  Library11  | Server-Web-Security | Web Spring Boot Project `Thyemleaf-Security` | [To-do]() |
 |  Library15  | WebFlux Video | WebFlux Project `Video Streaming` | [To-do]() |
 
+
+# Spring Boot Projects Details
   
 ## (6S-6C) ThymeLeaf Web Project `RestTemplate` (data from API Rest)
 <details>
