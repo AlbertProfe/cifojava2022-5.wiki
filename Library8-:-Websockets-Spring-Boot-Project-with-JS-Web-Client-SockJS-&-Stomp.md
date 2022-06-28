@@ -8,6 +8,7 @@ Welcome to the cifojava2022-5 wiki!
   - Library7 base
   - POM with dependencies:
     - STOMP websocket
+    - webjar for SockJS 
   - Intro to websocket: AWS ApiGateway with Lmabda-DynamoDB NoSQL, slack [link](https://cifojava2022.slack.com/archives/C03M96FBF4K/p1656325245026259)
     - AWS Lambda with trigger API Websokcet Gateway
       
