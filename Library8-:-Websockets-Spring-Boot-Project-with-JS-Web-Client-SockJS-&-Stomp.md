@@ -1,6 +1,6 @@
 Welcome to the cifojava2022-5 wiki!
 
-# Websockets Spring Boot Project with JS Web-Client
+# Websockets Spring Boot Project with JS Web-Client SockJS & Stomp
 
 ## Base project
 
@@ -12,7 +12,10 @@ Welcome to the cifojava2022-5 wiki!
 
 - To work from base-project
   - Stomp: [Using WebSocket to build an interactive web application](https://spring.io/guides/gs/messaging-stomp-websocket/)
-  - static JS client 
+  - `resources/static` JS client 
+  - example: 
+    - [Create Spring Boot + WebSocket Application using STOMP and SockJS](https://www.dariawan.com/tutorials/spring/create-spring-boot-websocket-app-using-stomp-and-sockjs/)
+    - [Spring Boot + WebSocket Basic Example](https://www.dariawan.com/tutorials/spring/spring-boot-websocket-basic-example/)
 
 ## New tools
  
@@ -21,6 +24,11 @@ Welcome to the cifojava2022-5 wiki!
  - `configureMessageBroker(`) method implements the default method in **WebSocketMessageBrokerConfigurer** to configure the message broker.
  - `registerStompEndpoints()` method registers the _/gs-guide-websocket_ endpoint, enabling SockJS fallback options so that alternate transports can be used if WebSocket is not available. 
    - The `SockJS` client will attempt to connect to _/gs-guide-websocket_ and use the best available transport (websocket, xhr-streaming, xhr-polling, and so on).
+
+ - WebSocket vs HTTP
+
+      ![WebSocket vs HTTP](https://drive.google.com/uc?id=1eZJ-ivU47NW47lJMrQfWqU3nOkoto1c8)
+
 
 ## Versions
 
