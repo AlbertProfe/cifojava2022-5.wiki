@@ -8,7 +8,7 @@ Welcome to the cifojava2022-5 wiki!
 | ------------- | ------------- | ------------- | ------------- 
 |  Library6server  | Server-Rest |Spring Boot Data `API Rest H2` | [Done]() |
 |  Library6client  | Client-Web | ThymeLeaf Web Project `RestTemplate` (data from API Rest) | [Done]() |
-|  Library8  | Server-Web | `Websockets` Spring Boot Project with JS Web-Client | [To-do]() |
+|  Library8  | Server-Web | `Websockets` Spring Boot Project with JS Web-Client | [Done](https://github.com/AlbertProfe/cifojava2022-5/tree/e3b3dc74bf7368c4228bcee4f9e706ac11a30fd1/library8) |
 |  Library9  | Server-GraphQL | `GraphQL` Spring Boot Project with PlayGround | [To-do]() |
 |  Library10  | Server-Web-Axios | `Axios` JS SPA Web Spring Boot Project | [Done](https://github.com/AlbertProfe/cifojava2022-5/tree/5f9f34909c26c6b5c5b4866ee59c3a450a3d9895/library10) |
 
@@ -17,10 +17,10 @@ Welcome to the cifojava2022-5 wiki!
 
 | Name | Type | Description | Link |
 | ------------- | ------------- | ------------- | ------------- 
-|  Library7  | Server-Rest | Web Spring Boot Project with `MongoDB`  | [Doing]() |
+|  Library7  | Server-Rest | Web Spring Boot Project with `MongoDB`  | [Done]() |
 |  Library12  | Server-Web | Web Spring Boot Projec with `DynamodDB AWS` | [To-do]() |
-|  Library13  | Server-Web | Web Spring Boot Project `WebFlux` | [Doing]() |
-|  Library14  | Server-Web | Web Spring Boot Project `WebFlux` with `Local-Reactive-MongoDB` | [Doing]() |
+|  Library13  | Server-Web | Web Spring Boot Project `WebFlux` | [Done]() |
+|  Library14  | Server-Web | Web Spring Boot Project `WebFlux` with `Local-Reactive-MongoDB` | [Done]() |
 
 ### Security and video projects
 
