@@ -8,14 +8,19 @@ Welcome to the cifojava2022-5 wiki!
   - Library7 base
   - POM with dependencies:
     - STOMP websocket
-    - 
+    
 
 - To work from base-project
-  - Stomp 
+  - Stomp: [Using WebSocket to build an interactive web application](https://spring.io/guides/gs/messaging-stomp-websocket/)
+  - static JS client 
 
 ## New tools
  
-
+ - `WebSocketConfig` is annotated with `@Configuration` to indicate that it is a Spring configuration class. 
+ - `@EnableWebSocketMessageBroker` enables WebSocket message handling, backed by a message broker.
+ - `configureMessageBroker(`) method implements the default method in **WebSocketMessageBrokerConfigurer** to configure the message broker.
+ - `registerStompEndpoints()` method registers the _/gs-guide-websocket_ endpoint, enabling SockJS fallback options so that alternate transports can be used if WebSocket is not available. 
+   - The `SockJS` client will attempt to connect to _/gs-guide-websocket_ and use the best available transport (websocket, xhr-streaming, xhr-polling, and so on).
 
 ## Versions
 
