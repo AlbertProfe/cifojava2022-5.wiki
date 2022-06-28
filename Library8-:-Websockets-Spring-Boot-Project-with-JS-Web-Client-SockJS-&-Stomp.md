@@ -8,7 +8,6 @@ Welcome to the cifojava2022-5 wiki!
   - Library7 base
   - POM with dependencies:
     - STOMP websocket
-    
 
 - To work from base-project
   - Stomp: [Using WebSocket to build an interactive web application](https://spring.io/guides/gs/messaging-stomp-websocket/)
@@ -16,7 +15,10 @@ Welcome to the cifojava2022-5 wiki!
   - example: 
     - [Create Spring Boot + WebSocket Application using STOMP and SockJS](https://www.dariawan.com/tutorials/spring/create-spring-boot-websocket-app-using-stomp-and-sockjs/)
     - [Spring Boot + WebSocket Basic Example](https://www.dariawan.com/tutorials/spring/spring-boot-websocket-basic-example/)
+ - WebSocket general sheme
 
+    ![WebSocket](https://drive.google.com/uc?id=1eYbctoAcoA1FRwqmHyFFvuP2kPqRtZCf )
+    
 ## New tools
  
  - `WebSocketConfig` is annotated with `@Configuration` to indicate that it is a Spring configuration class. 
@@ -27,7 +29,7 @@ Welcome to the cifojava2022-5 wiki!
 
  - WebSocket vs HTTP
 
-      ![WebSocket vs HTTP](https://drive.google.com/uc?id=1eZJ-ivU47NW47lJMrQfWqU3nOkoto1c8)
+      ![WebSocket vs HTTP](https://drive.google.com/uc?id=1yDiCdQWSU3SyGBaxLjMh1ZIrjkR9_iwp)
 
 
 ## Versions
