@@ -8,9 +8,9 @@ Welcome to the cifojava2022-5 wiki!
   - Library5 base
   - POM 
     - ThymeLeaf dependency
-    - DataBase H2: Library2
-      - [First-time CREATE DDL](https://drive.google.com/file/d/1G5kxJpUKaL1lHpwez_w8_nCIqF68WVLx/view) : First-time CREATE DDL option (after that UPDATE) in application.properties
-      - Application.properties
+  - DataBase H2: Library2
+    - [First-time CREATE DDL](https://drive.google.com/file/d/1G5kxJpUKaL1lHpwez_w8_nCIqF68WVLx/view) : First-time CREATE DDL option (after that UPDATE) in application.properties
+    - Application.properties
  
     
 ## New tools
@@ -28,7 +28,8 @@ Welcome to the cifojava2022-5 wiki!
             <artifactId>spring-security-test</artifactId>
             <scope>test</scope>
          </dependency>  
-
+  - Datasource H2 in memory:` spring.datasource.url=jdbc:h2:mem:testdb`
+  - [Data.sql](https://github.com/AlbertProfe/cifojava2022-5/blob/5940cdc40f9f0d94f8089f37f972ee2fd769a7f6/library11/src/main/resources/data.sql) in `resources` 
 
 ## Versions
 
