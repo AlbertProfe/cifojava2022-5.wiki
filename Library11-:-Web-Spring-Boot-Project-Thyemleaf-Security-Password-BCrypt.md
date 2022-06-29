@@ -5,16 +5,29 @@ Welcome to the cifojava2022-5 wiki!
 ## Base project
 
 - Base project:
-  - Library7 base
-  - 
-    
-
-- To work from base-project
-  - 
+  - Library5 base
+  - POM 
+    - ThymeLeaf dependency
+    - DataBase H2: Library2
+      - [First-time CREATE DDL](https://drive.google.com/file/d/1G5kxJpUKaL1lHpwez_w8_nCIqF68WVLx/view) : First-time CREATE DDL option (after that UPDATE) in application.properties
+      - Application.properties
+ 
     
 ## New tools
  
- - 
+ - Let's encrypt password: [bcrypt](https://bcrypt-generator.com/)
+ - [Securing a Web Application](https://spring.io/guides/gs/securing-web/)
+ - POM dependency
+
+          <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-security</artifactId>
+          </dependency>
+          <dependency>
+            <groupId>org.springframework.security</groupId>
+            <artifactId>spring-security-test</artifactId>
+            <scope>test</scope>
+         </dependency>  
 
 
 ## Versions
