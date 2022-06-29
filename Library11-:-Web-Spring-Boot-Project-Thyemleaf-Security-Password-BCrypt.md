@@ -29,6 +29,7 @@ Welcome to the cifojava2022-5 wiki!
          </dependency>  
   - **Datasource H2 in memory**: `spring.datasource.url=jdbc:h2:mem:testdb`
  - Let's encrypt password: [bcrypt](https://bcrypt-generator.com/)
+   - Passswords: 1234 but **biaggio/hello_biaggio**
    - [Data.sql](https://github.com/AlbertProfe/cifojava2022-5/blob/5940cdc40f9f0d94f8089f37f972ee2fd769a7f6/library11/src/main/resources/data.sql) in `resources` 
 
               INSERT INTO CUSTOMER (ID, FIRSTNAME, LASTNAME, USERNAME, PASSWORD) VALUES (1, 'Toni', 'Montana', 'toni', $2a$12$p7soZI3kAFcxv7QFRFzNP.gjmhHrpDACSJpoTmJQnFFWD6u7IeXNe');
