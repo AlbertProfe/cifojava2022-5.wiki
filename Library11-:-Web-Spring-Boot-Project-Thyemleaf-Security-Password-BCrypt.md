@@ -17,7 +17,8 @@ Welcome to the cifojava2022-5 wiki!
  
  - Spring official documentation: 
    - Project security: [Securing a Web Application](https://spring.io/guides/gs/securing-web/)
-   - Architecture (advanced): [https://spring.io/guides/topicals/spring-security-architecture/](Spring Security Architecture) 
+   - Architecture (_advanced_): [Spring Security Architecture](https://spring.io/guides/topicals/spring-security-architecture/) 
+
  - POM dependency
 
           <dependency>
