@@ -75,5 +75,8 @@ Welcome to the cifojava2022-5 wiki!
    - Project folder-tree:
 
 ![folder-tree]( https://drive.google.com/uc?id=1hN45hQfhRlXT2DM4EU1XsgxtShB9j9-8)
+   - Project execution:
+ 
+![folder-tree]( https://drive.google.com/uc?id=1XPMp5aSmECOs8KqWy41jinlmiXPnd3ZR)
 
 
