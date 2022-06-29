@@ -28,7 +28,7 @@ Welcome to the cifojava2022-5 wiki!
             <artifactId>spring-security-test</artifactId>
             <scope>test</scope>
          </dependency>  
-  - Datasource H2 in memory:` spring.datasource.url=jdbc:h2:mem:testdb`
+  - Datasource H2 in memory: `spring.datasource.url=jdbc:h2:mem:testdb`
   - [Data.sql](https://github.com/AlbertProfe/cifojava2022-5/blob/5940cdc40f9f0d94f8089f37f972ee2fd769a7f6/library11/src/main/resources/data.sql) in `resources` 
   - `resources/templates`:
     - [hello.html](https://github.com/AlbertProfe/cifojava2022-5/blob/main/library11/src/main/resources/templates/hello.html)
