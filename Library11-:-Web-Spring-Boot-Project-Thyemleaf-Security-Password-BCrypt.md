@@ -37,7 +37,31 @@ Welcome to the cifojava2022-5 wiki!
   - Java Configuration classes:
     - [CustomerUserDetailService.java ](https://github.com/AlbertProfe/cifojava2022-5/blob/5940cdc40f9f0d94f8089f37f972ee2fd769a7f6/library11/src/main/java/io/company/securityDemo/CustomerUserDetailService.java) 
     - [MvcConfig.java](https://github.com/AlbertProfe/cifojava2022-5/blob/5940cdc40f9f0d94f8089f37f972ee2fd769a7f6/library11/src/main/java/io/company/securityDemo/MvcConfig.java) 
-    - [WebSecurityConfig.java](https://github.com/AlbertProfe/cifojava2022-5/blob/5940cdc40f9f0d94f8089f37f972ee2fd769a7f6/library11/src/main/java/io/company/securityDemo/WebSecurityConfig.java) 
+    - [WebSecurityConfig.java](https://github.com/AlbertProfe/cifojava2022-5/blob/5940cdc40f9f0d94f8089f37f972ee2fd769a7f6/library11/src/main/java/io/company/securityDemo/WebSecurityConfig.java)
+  - Customizing Authentication Managers:
+
+                 @Configuration
+                         public class ApplicationSecurity extends WebSecurityConfigurerAdapter {
+
+                         @Autowired
+                         DataSource dataSource;
+
+                         ... // web stuff here
+
+                         @Override
+                         public void configure(AuthenticationManagerBuilder builder) {
+                             builder.jdbcAuthentication().dataSource(dataSource).withUser("dave")
+                             .password("secret").roles("USER");
+                     }
+
+                  }  
+ - **How Spring Security works?** It is a _single physical Filter_ but delegates processing to a **chain of internal filters**
+
+     - Spring Security is a single filter, but, inside of it, there are additional filters, each playing a special role
+![SpringSecurity](https://raw.githubusercontent.com/spring-guides/top-spring-security-architecture/main/images/security-filters.png)
+     - The following picture shows the dispatch happening based on matching the request path (/foo/** matches before /**). This is very common but not the only way to match a request. The most important feature of this dispatch process is that only one chain ever handles a request.
+![security-filter](https://raw.githubusercontent.com/spring-guides/top-spring-security-architecture/main/images/security-filters-dispatch.png) 
+
 
 ## Versions
 
