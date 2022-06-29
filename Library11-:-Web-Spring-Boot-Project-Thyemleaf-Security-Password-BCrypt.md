@@ -16,7 +16,7 @@ Welcome to the cifojava2022-5 wiki!
 ## New tools
  
  - Let's encrypt password: [bcrypt](https://bcrypt-generator.com/)
- - [Securing a Web Application](https://spring.io/guides/gs/securing-web/)
+ - Spring official documentation: [Securing a Web Application](https://spring.io/guides/gs/securing-web/)
  - POM dependency
 
           <dependency>
