@@ -9,7 +9,7 @@ Welcome to the cifojava2022-5 wiki!
 |  Library6s  | Server-Rest |Spring Boot Data `API Rest H2` | **[Done](https://github.com/AlbertProfe/cifojava2022-5/tree/main/library6server)** |
 |  Library6c  | Client-Web | ThymeLeaf Web Project `RestTemplate` (data from API Rest) | **[Done](https://github.com/AlbertProfe/cifojava2022-5/tree/main/library6client)** |
 |  Library8  | Server-Web | `Websockets` Spring Boot Project with JS Web-Client SockJS & Stomp | **[Done](https://github.com/AlbertProfe/cifojava2022-5/tree/e3b3dc74bf7368c4228bcee4f9e706ac11a30fd1/library8)** |
-|  Library9  | Server-GraphQL | `GraphQL` Spring Boot Project with PlayGround | [To-do]() |
+|  Library9  | Server-GraphQL | `GraphQL` Spring Boot Project with PlayGround | [Done](https://github.com/AlbertProfe/cifojava2022-5/tree/main/library9) |
 |  Library10  | Server-Web-Axios | `Axios` JS SPA Web Spring Boot Project | **[Done](https://github.com/AlbertProfe/cifojava2022-5/tree/5f9f34909c26c6b5c5b4866ee59c3a450a3d9895/library10)** |
 
 
