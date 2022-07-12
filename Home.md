@@ -18,7 +18,7 @@ Welcome to the cifojava2022-5 wiki!
 | Name | Type | Description | Link |
 | ------------- | ------------- | ------------- | ------------- 
 |  Library7  | Server-Rest | Web Spring Boot Project with `MongoDB`  | **[Done](https://github.com/AlbertProfe/cifojava2022-5/tree/main/library7)** |
-|  Library12  | Server-Web | Web Spring Boot Projec with `DynamodDB AWS` | [To-do]() |
+|  Library12  | Server-Web | Web Spring Boot Projec with `DynamodDB AWS` | **[Done](https://github.com/AlbertProfe/cifojava2022-5/tree/7934e2e8e9de9250c17cbb38d5911e37e8ce5eca/library12)** |
 |  Library13  | Server-Web | Web Spring Boot Project `WebFlux` | **[Done](https://github.com/AlbertProfe/cifojava2022-5/tree/main/library13)** |
 |  Library14  | Server-Web | Web Spring Boot Project `WebFlux` with `Local-Reactive-MongoDB` | **[Done](https://github.com/AlbertProfe/cifojava2022-5/tree/main/library14)** |
 
